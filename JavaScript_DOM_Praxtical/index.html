@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="changeColor()">Change Color</button>
+    <script>
+        function changeColor() {
+            let randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+            document.body.style.background = randomColor;
+        }
+    </script>
+</body>
+</html>

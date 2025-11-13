@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form onsubmit="return validateForm()">
+        Name: <input type="text" id="name"><br><br>
+        Email: <input type="email" id="email"><br><br>
+        Password: <input type="password" id="pass"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        function validateForm() {
+            let n = document.getElementById("name").value;
+            let e = document.getElementById("email").value;
+            let p = document.getElementById("pass").value;
+            if (n === "" || e === "" || p === "") {
+                alert("All fields are required!");
+                return false;
+            }   
+        }
+    </script>
+</body>
+</html>
